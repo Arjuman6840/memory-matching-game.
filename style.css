@@ -1,0 +1,175 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', sans-serif;
+    background: linear-gradient(135deg, #20145c, #6941a5, #b28bdc);
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 25px 15px;
+}
+
+.container {
+    width: 100%;
+    max-width: 750px;
+    background: rgba(255, 255, 255, 0.95);
+    padding: 30px;
+    border-radius: 25px;
+    text-align: center;
+    box-shadow: 0 10px 35px rgba(0, 0, 0, 0.3);
+}
+
+header h1 {
+    color: #57318c;
+    font-size: 32px;
+    margin-bottom: 10px;
+}
+
+header p {
+    color: #777;
+    margin-bottom: 25px;
+}
+
+.game-info {
+    display: flex;
+    justify-content: space-around;
+    gap: 10px;
+    margin-bottom: 25px;
+}
+
+.info-box {
+    background: #eee5ff;
+    padding: 15px;
+    border-radius: 12px;
+    flex: 1;
+    color: #58318c;
+}
+
+.info-box span {
+    font-size: 14px;
+}
+
+.info-box h2 {
+    margin-top: 8px;
+}
+
+.controls {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 12px;
+    flex-wrap: wrap;
+    margin-bottom: 25px;
+}
+
+select, button {
+    padding: 11px 16px;
+    border: none;
+    border-radius: 10px;
+    font-size: 15px;
+}
+
+select {
+    background: #eee5ff;
+    color: #58318c;
+}
+
+button {
+    background: #7145b5;
+    color: white;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+button:hover {
+    background: #4d288b;
+    transform: translateY(-2px);
+}
+
+.game-board {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 12px;
+    max-width: 500px;
+    margin: auto;
+}
+
+.card {
+    aspect-ratio: 1 / 1;
+    background: linear-gradient(135deg, #8054c5, #b28bdc);
+    border-radius: 15px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 38px;
+    cursor: pointer;
+    color: white;
+    transition: transform 0.3s, background 0.3s;
+    user-select: none;
+}
+
+.card:hover {
+    transform: scale(1.04);
+}
+
+.card.flipped,
+.card.matched {
+    background: #fce4f0;
+    color: #58318c;
+    border: 2px solid #b28bdc;
+}
+
+.card.matched {
+    background: #d9f5e3;
+    border-color: #55b978;
+    cursor: default;
+}
+
+.message {
+    display: none;
+    color: #633b9d;
+    font-size: 23px;
+    font-weight: bold;
+    margin-top: 25px;
+}
+
+.play-again {
+    display: none;
+    margin: 15px auto;
+    background: #e99bbf;
+}
+
+footer {
+    margin-top: 25px;
+    color: #888;
+    font-size: 13px;
+}
+
+@media (max-width: 500px) {
+    .container {
+        padding: 18px;
+    }
+
+    header h1 {
+        font-size: 24px;
+    }
+
+    .game-board {
+        gap: 8px;
+    }
+
+    .card {
+        font-size: 27px;
+        border-radius: 10px;
+    }
+
+    .info-box {
+        padding: 10px 5px;
+    }
+}
